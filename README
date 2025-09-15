@@ -1,0 +1,17 @@
+DMT - Dumb Minimalist Tool for AUR v1.1
+Usage: dmt.sh <operation> [options] [packages]
+
+Operations:
+  -S[isucy] [packages]  Install packages (repos first, then AUR)
+    -i                  Show package information
+    -s                  Search packages  
+    -u                  System upgrade (including AUR)
+    -c                  Clean caches (pacman + DMT)
+    -y                  Refresh package databases
+  
+  -G[d] [packages]      Clone AUR packages to current directory
+    -d                  Include dependencies
+
+Pacman operations (passed directly):
+  -D, -F, -Q, -R, -T, -U [options] [packages]
+
